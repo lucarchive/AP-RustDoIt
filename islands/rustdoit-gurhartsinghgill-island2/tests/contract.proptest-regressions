@@ -1,0 +1,7 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc 8de146316efb16b0a50cb96757fe51058d387316bed1afbb2b68d9e78becda35 # shrinks to (_treasure, clue) = (Cell { q: 0, r: 0 }, HalfPlane { axis: Q, bound: AtLeast(0) }), seed = 0, params = Params { archipelago_radius: 12, island_count: 8, cliff_count: 6, rock_count: 12, vision_range: 6, bombard_range: 2, bombard_damage: 1, hull_strength: 3, round_cap: 200, round_deadline_ms: 500 }, me = 0, noise = [Moor(6), CanMoor(0), CanMoor(0), Ask(1), Moor(7)]

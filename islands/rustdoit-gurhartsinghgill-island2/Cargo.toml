@@ -1,0 +1,17 @@
+[package]
+name = "rustdoit-gurhartsinghgill-island2"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# The Working Group's common code
+ap-2026-common-code.workspace = true
+# Map-free clue weakening, shared with island1
+rustdoit-gurhartsinghgill-island1 = { path = "../rustdoit-gurhartsinghgill-island1" }
+
+[dev-dependencies]
+proptest = "1"
+
+# Inherit the lint rules defined once in the root Cargo.toml
+[lints]
+workspace = true
